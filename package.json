@@ -1,0 +1,18 @@
+{
+  "name": "akenmed-healthcare-platform",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Akenmed Healthcare corporate site, product catalogue and secure partner portal",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env server.js",
+    "setup": "node scripts/setup.js",
+    "admin:hash": "node scripts/hash-password.js",
+    "backup:restore": "node --env-file-if-exists=.env scripts/restore-backup.js",
+    "test": "node --test"
+  }
+}
